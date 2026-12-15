@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.17] - 2026-12-15
+
+### Fixed
+- In French, the status line during a turn ("Dés qui marquent, puis Lancer
+  ou Encaisser") is no longer cut off.
+
 ## [1.0.16] - 2026-12-09
 
 ### Changed

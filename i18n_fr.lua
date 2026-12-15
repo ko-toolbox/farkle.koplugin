@@ -8,7 +8,7 @@ return {
     ["Selected: %1"]     = { fr = "Sélection : %1", es = "Selección: %1", de = "Auswahl: %1" },
 
     -- Status
-    ["Select scoring dice, then Roll or Bank"] = { fr = "Choisissez des dés qui marquent, puis Lancer ou Encaisser", es = "Elige dados que puntúen y luego Lanzar o Guardar", de = "Wähle punktende Würfel, dann Würfeln oder Sichern" },
+    ["Select scoring dice, then Roll or Bank"] = { fr = "Dés qui marquent, puis Lancer ou Encaisser", es = "Elige dados que puntúen y luego Lanzar o Guardar", de = "Wähle punktende Würfel, dann Würfeln oder Sichern" },
     ["That die is already set aside."]   = { fr = "Ce dé est déjà mis de côté.", es = "Ese dado ya está apartado.", de = "Dieser Würfel liegt schon beiseite." },
     ["Every selected die must score."]   = { fr = "Chaque dé choisi doit marquer.", es = "Cada dado elegido debe puntuar.", de = "Jeder gewählte Würfel muss punkten." },
     ["Select at least one scoring die."] = { fr = "Choisissez au moins un dé qui marque.", es = "Elige al menos un dado que puntúe.", de = "Wähle mindestens einen punktenden Würfel." },
